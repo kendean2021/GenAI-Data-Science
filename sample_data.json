@@ -1,0 +1,87 @@
+[
+  {
+    "id": "d1",
+    "title": "Cloud Migration Playbook",
+    "text": "A step-by-step guide to migrating workloads to Azure and GCP with governance, tagging, and GP2 to GP3 storage optimization.",
+    "tags": [
+      "cloud",
+      "migration",
+      "azure",
+      "gcp",
+      "governance"
+    ]
+  },
+  {
+    "id": "d2",
+    "title": "Disaster Recovery for Healthcare",
+    "text": "Designing DR in regulated environments: RPO/RTO targets, backup retention, and periodic failover drills for HIPAA workloads.",
+    "tags": [
+      "healthcare",
+      "dr",
+      "backup",
+      "hipaa"
+    ]
+  },
+  {
+    "id": "d3",
+    "title": "Automation: Snapshot Cleanup",
+    "text": "A runbook for deleting aged snapshots, reducing storage costs and improving operational hygiene across accounts.",
+    "tags": [
+      "automation",
+      "snapshots",
+      "cost",
+      "storage"
+    ]
+  },
+  {
+    "id": "d4",
+    "title": "Kubernetes Service Ops",
+    "text": "Operating AKS clusters: node pools, autoscaling, rolling upgrades, and observability patterns using Dynatrace and Prometheus.",
+    "tags": [
+      "kubernetes",
+      "aks",
+      "observability"
+    ]
+  },
+  {
+    "id": "d5",
+    "title": "AI-Assisted Incident Response",
+    "text": "Using LLMs to accelerate incident triage, root-cause hypotheses, and runbook retrieval with guardrails.",
+    "tags": [
+      "ai",
+      "incident",
+      "runbook"
+    ]
+  },
+  {
+    "id": "d6",
+    "title": "Compliance in the Cloud",
+    "text": "Mapping controls to ISO 27001 and SOC2 with automated evidence collection and change management integration.",
+    "tags": [
+      "compliance",
+      "iso27001",
+      "soc2",
+      "change"
+    ]
+  },
+  {
+    "id": "d7",
+    "title": "Cost Optimization Wins",
+    "text": "Rightsizing, GP2 to GP3 migration, and reserved instances led to 28% CapEx reduction and 19% OpEx savings over 2 quarters.",
+    "tags": [
+      "cloud",
+      "cost",
+      "finance"
+    ]
+  },
+  {
+    "id": "d8",
+    "title": "Service Management with Jira",
+    "text": "Practical JSM workflows: incident, request, and change with CMDB integration and automation rules.",
+    "tags": [
+      "jsm",
+      "servicenow",
+      "itil"
+    ]
+  }
+]
